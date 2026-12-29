@@ -31,8 +31,8 @@ Engenheiro de Software formado pela [PUC Minas](https://www.pucminas.br/).
 
 <div align="center">
 
-<img height="160" src="https://github-readme-stats.vercel.app/api?username=joaopteles&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0B0F14" />
-<img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=joaopteles&layout=compact&theme=tokyonight&hide_border=true&bg_color=0B0F14" />
+<img height="160" src="https://github-readme-stats-sigma-five.vercel.app/api?username=joaopteles&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0B0F14" />
+<img height="160" src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=joaopteles&layout=compact&theme=tokyonight&hide_border=true&bg_color=0B0F14" />
 
 </div>
 
